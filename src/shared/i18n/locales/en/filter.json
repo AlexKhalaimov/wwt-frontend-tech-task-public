@@ -1,1 +1,12 @@
-{}
+{
+	"homeTitle": "Filter demo",
+	"open": "Open filters",
+	"current": "Applied filters (JSON)",
+	"title": "Filter",
+	"close": "Close",
+	"apply": "Apply",
+	"clearAll": "Clear all parameters",
+	"confirm": "Do you want to apply new filter",
+	"useOld": "Use old filter",
+	"applyNew": "Apply new filter"
+}
